@@ -4,8 +4,8 @@
 # matplotlib, mkdocs, etc.) left over from exploration — safe to ignore
 # unless you build new features that need them.
 
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
+fastapi==0.115.0, <1.0
+uvicorn[standard]==0.30, <1.0
 pydantic==2.6, <3.0
-python-multipart==0.0.9
+python-multipart==0.0.9, <1.0
 numpy>=1.26,<3.0
