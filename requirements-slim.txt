@@ -1,0 +1,11 @@
+# Slim requirements — everything the app actually imports.
+# Faster installs, faster Render builds, fewer things to break.
+# The full requirements.txt has ~30 unused packages (xgboost, shap,
+# matplotlib, mkdocs, etc.) left over from exploration — safe to ignore
+# unless you build new features that need them.
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.11.7
+python-multipart==0.0.9
+numpy>=1.26,<3.0

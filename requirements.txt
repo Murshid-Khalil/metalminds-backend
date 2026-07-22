@@ -1,0 +1,57 @@
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.11.7
+python-multipart==0.0.9
+
+# Data Processing
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.16.3
+
+# Machine Learning
+scikit-learn==1.8.0
+xgboost==3.3.0
+shap==0.46.0
+joblib==1.5.3
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.8.0
+kaleido==1.3.0
+
+# Statistics
+statsmodels==0.14.6
+yellowbrick==1.5
+
+# Deep Learning (Optional - for future modules)
+# tensorflow==2.15.0
+# torch==2.1.0
+
+# API & Web
+requests==2.32.4
+httpx==0.27.0
+
+# Database (Optional)
+# sqlalchemy==2.0.23
+# psycopg2-binary==2.9.9
+
+# Utilities
+python-dotenv==1.1.1
+openpyxl==3.1.5
+pyarrow==21.0.0
+tabulate==0.10.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Development
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.2
